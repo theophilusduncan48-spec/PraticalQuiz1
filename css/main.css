@@ -1,0 +1,157 @@
+/* CSS Document */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: #e8e8e8;
+	padding: 20px;
+}
+
+#page_wrapper {
+	max-width: 800px;
+	margin: 0 auto;
+	background-color: #ffffff;
+	border: 3px solid #00cc00;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#page_header {
+	background: url('../img/header.jpg') center/cover;
+	color: #ffff99;
+	padding: 60px 20px;
+	text-align: center;
+	min-height: 150px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background-color: #333;
+	background-image: url('../img/header.jpg'), linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4));
+	background-size: cover;
+	background-position: center;
+}
+
+#page_header h1 {
+	font-size: 48px;
+	font-weight: bold;
+	letter-spacing: 8px;
+	margin: 0;
+	padding: 0;
+}
+
+#page_header p {
+	font-size: 18px;
+	letter-spacing: 4px;
+	margin-top: 10px;
+}
+
+#page_content {
+	display: flex;
+	min-height: 500px;
+}
+
+#left_side {
+	flex: 1;
+	padding: 20px;
+	background-color: #ffffcc;
+	border-right: 2px solid #cccc99;
+}
+
+#right_side {
+	width: 250px;
+	padding: 20px;
+	background-color: #ffcc99;
+}
+
+.content_section {
+	margin-bottom: 20px;
+}
+
+.content_section h2 {
+	color: #996633;
+	font-size: 18px;
+	font-weight: bold;
+	margin-bottom: 10px;
+	text-transform: uppercase;
+}
+
+.content_section p {
+	color: #333333;
+	font-size: 13px;
+	line-height: 1.6;
+	text-align: justify;
+	margin-bottom: 10px;
+}
+
+#info_box {
+	background-color: #cccc99;
+	padding: 15px;
+	border-radius: 0;
+}
+
+#info_box h3 {
+	background-color: #666666;
+	color: #ffffff;
+	padding: 8px;
+	margin: -15px -15px 15px -15px;
+	font-size: 16px;
+	text-align: center;
+	font-weight: bold;
+}
+
+#info_box h4 {
+	color: #666666;
+	font-size: 12px;
+	font-weight: bold;
+	margin-top: 15px;
+	margin-bottom: 8px;
+	text-transform: uppercase;
+}
+
+#info_box h4:first-of-type {
+	margin-top: 0;
+}
+
+#info_box ul {
+	list-style: none;
+	margin-bottom: 15px;
+}
+
+#info_box li {
+	margin-bottom: 6px;
+	font-size: 12px;
+}
+
+#info_box li:before {
+	content: "■ ";
+	color: #333333;
+	margin-right: 6px;
+	font-weight: bold;
+}
+
+#info_box a {
+	color: #0066cc;
+	text-decoration: underline;
+}
+
+#info_box a:visited {
+	color: #0066cc;
+}
+
+#page_footer {
+	background: url('../img/footer.jpg') center/cover;
+	background-color: #666666;
+	color: #ffffff;
+	text-align: center;
+	padding: 15px;
+	font-size: 12px;
+}
+
+#page_footer p {
+	margin: 0;
+}
